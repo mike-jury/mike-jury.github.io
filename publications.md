@@ -18,7 +18,10 @@ published versions.
 
 ## preprints
 
-- [Limiting eigenvalue distribution and entropy of multi-Toeplitz matrices](https://arxiv.org/abs/2608.17859)  
+- [Contractive representations of commutative logmodular algebras are completely contractive](https://arxiv.org/abs/2612.25506)  
+  with M. Dritschel and S. McCullough
+
+- [Limiting eigenvalue distribution and entropy of multi-Toeplitz matrices](https://arxiv.org/abs/2608.17859)    
   with A. Memana
 
 - [Free versions of the strong Szegő limit theorem](https://arxiv.org/abs/2607.25980)  
